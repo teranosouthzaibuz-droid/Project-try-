@@ -18,7 +18,7 @@ from proxy_manager import ProxyManager
 from gmail_engine import GmailEngine
 
 # Initialize
-bot = Bot(token='8465860341:AAFYv9bkH-3ST83flC1keAQiJQof3fFDedw')
+bot = Bot(token='9065752894:AAHI6isEHG3Es_YgpnhTkzneGTpozRkog-I')
 dp = Dispatcher(storage=MemoryStorage())
 router = Router()
 dp.include_router(router)
