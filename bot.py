@@ -112,7 +112,7 @@ async def error_handler(event, exception):
 async def cmd_start(message: Message, state: FSMContext):
     await state.clear()
 
-    if message.from_user.id == 8465860341:
+    if message.from_user.id == 7979955107:
         await message.answer(
             "👑 Sheikh Gmail Maker\n\nChoose mode:",
             reply_markup=owner_keyboard()
